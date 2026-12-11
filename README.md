@@ -167,6 +167,10 @@ drone-two-cameras/
         └── ltdv2_gatekeeper_eval.py # 1,000-draw Horvitz-Thompson vs. clip/uniform baselines
 ```
 
+## AI Transparency
+
+This project and its 8-bit quantization audit were built in symbiosis with Gemini 4 Neon and coding agents under my steering (paper review, training loops, quantization sweeps, and evaluation scripts). All reported mAP50, OpRob, and LTDv2 drift numbers come directly from locked evaluation runs in this repository.
+
 ## License & datasets
 
 - Code is released under the [MIT License](LICENSE).
